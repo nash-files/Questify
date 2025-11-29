@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Camera Interface Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0dccf2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-hidden">
+<div class="absolute inset-0 z-0 bg-cover bg-center" data-alt="A person's point-of-view shot looking down at their desk with a laptop, camera, and a plant." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDhcZGytkAbVebb_3ZaW2SVPt-admleWSDkkwrvVanCE-yVvisMuYzjbG5LljuCMxNIyLVFjybv8Gee2GMH0DW7pnLU41nka3S1nHTnMl0du6ofS5p82_H12jW31u6DqkKDOD-hOAahYHstoWC8i4CMpWf9d68mLHfJVrT0fLjgNznWCLv_4U2r7qSfM60nNMR6p7AnnZc3qSme69BijpZuJFcBBL9bTZtmExC7GMIT22FdAHowIjH5g38GPtwYDzV1lPDTY7duQQ');"></div>
+<div class="absolute inset-0 z-10 bg-black/30"></div>
+<div class="relative z-20 flex h-full flex-col justify-between p-4 pt-6 pb-8 text-white">
+<div class="flex w-full items-start justify-between gap-4">
+<div class="flex items-center gap-2 rounded-full bg-black/40 px-3 py-3 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xl text-primary">close</span>
+</div>
+<div class="flex shrink-0 flex-col items-center justify-center gap-2 rounded-full bg-black/40 p-2 text-center backdrop-blur-sm aspect-square size-14">
+<p class="text-xs font-bold leading-none tracking-[-0.015em]">QUEST</p>
+<p class="text-lg font-bold leading-none">3/4</p>
+</div>
+</div>
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72">
+<div class="relative w-full h-full">
+<div class="absolute top-0 left-0 h-16 w-16 border-t-4 border-l-4 border-primary rounded-tl-2xl"></div>
+<div class="absolute top-0 right-0 h-16 w-16 border-t-4 border-r-4 border-primary rounded-tr-2xl"></div>
+<div class="absolute bottom-0 left-0 h-16 w-16 border-b-4 border-l-4 border-primary rounded-bl-2xl"></div>
+<div class="absolute bottom-0 right-0 h-16 w-16 border-b-4 border-r-4 border-primary rounded-br-2xl"></div>
+<div class="absolute inset-1/2 -translate-x-1/2 -translate-y-1/2 size-4 rounded-full bg-primary/80"></div>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="rounded-xl bg-black/50 p-3 backdrop-blur-lg w-full max-w-sm">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary to-cyan-400">
+<span class="material-symbols-outlined text-2xl text-background-dark">auto_awesome</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-primary">AI HINT</p>
+<p class="font-medium leading-tight">Focus on the plant to complete the quest!</p>
+</div>
+</div>
+</div>
+<div class="flex w-full items-center justify-center">
+<div class="flex w-full max-w-sm items-center justify-around rounded-full bg-black/50 p-2 backdrop-blur-lg">
+<button class="flex size-14 items-center justify-center rounded-full text-white/80 transition-colors hover:text-white">
+<span class="material-symbols-outlined text-3xl">photo_library</span>
+</button>
+<button class="relative flex shrink-0 items-center justify-center rounded-full size-16 bg-white/90 text-black shadow-lg">
+<div class="absolute inset-0.5 rounded-full bg-white"></div>
+<div class="absolute inset-0 rounded-full border-4 border-black"></div>
+</button>
+<button class="flex size-14 items-center justify-center rounded-full text-white/80 transition-colors hover:text-white">
+<span class="material-symbols-outlined text-3xl">autorenew</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

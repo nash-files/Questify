@@ -1,0 +1,11 @@
+
+> questify@1.0.0 web
+> expo start --web
+
+env: load .env
+env: export NEXT_PUBLIC_SUPABASE_URL NEXT_PUBLIC_SUPABASE_ANON_KEY GEMINI_API_KEY
+Starting project at /app/questify
+React Compiler enabled
+Starting Metro Bundler
+Waiting on http://localhost:8081
+Logs for your project will appear below.

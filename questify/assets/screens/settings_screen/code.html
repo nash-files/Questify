@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#c113ec",
+            "background-light": "#f8f6f8",
+            "background-dark": "#1e1022",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col overflow-x-hidden bg-background-light dark:bg-background-dark">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<button class="text-slate-800 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Settings</h1>
+<div class="size-10 shrink-0"></div> <!-- Spacer for centering title -->
+</header>
+<main class="flex-grow px-4">
+<!-- User Info Card -->
+<div class="flex items-center gap-4 py-4 mt-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16" data-alt="User's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCEz5lLfWqj9-LrHcTfU3Q3-IiNcrSZCmUO2GDH9oGT5OX5JiUnNFpjGo7_-CNSVAvj8B7IrgJygfUSR29M5PujLZC6JC-NvJrCTZfZwBgtUoLPnrfE5D4CTAG6qrNg4m78NxjvWgYB3lxlcHBlG_DcFSU971DyvGZQvFi_YVkJF_54Asocu7ADDgQcp020x_2FHlkDgeeyTYCHmNhYbjy0yNG8JE1df0s2_2mAuaR93k8HvmJAZVYXyJ0dOaaEhzP9O-hxSOgCeA");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-lg font-medium leading-normal">aether_quest</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">user@email.com</p>
+</div>
+</div>
+<!-- Account Section -->
+<section class="mt-6">
+<h2 class="text-slate-600 dark:text-slate-400 text-sm font-bold uppercase tracking-wider px-4 pb-2">ACCOUNT</h2>
+<div class="bg-slate-200/50 dark:bg-slate-800/20 rounded-lg overflow-hidden">
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Edit Profile</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<div class="h-px bg-slate-200 dark:bg-slate-800/50 w-full ml-18"></div>
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Change Password</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<div class="h-px bg-slate-200 dark:bg-slate-800/50 w-full ml-18"></div>
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">link</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Connected Accounts</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+</div>
+</section>
+<!-- Preferences Section -->
+<section class="mt-8">
+<h2 class="text-slate-600 dark:text-slate-400 text-sm font-bold uppercase tracking-wider px-4 pb-2">PREFERENCES</h2>
+<div class="bg-slate-200/50 dark:bg-slate-800/20 rounded-lg overflow-hidden">
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Notifications</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<div class="h-px bg-slate-200 dark:bg-slate-800/50 w-full ml-18"></div>
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">visibility_off</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Privacy Settings</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<div class="h-px bg-slate-200 dark:bg-slate-800/50 w-full ml-18"></div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Dark Mode</p>
+</div>
+<div class="shrink-0">
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-slate-300 dark:bg-slate-700 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-slate-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white rtl:peer-checked:after:-translate-x-full"></div>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Support & Legal Section -->
+<section class="mt-8">
+<h2 class="text-slate-600 dark:text-slate-400 text-sm font-bold uppercase tracking-wider px-4 pb-2">SUPPORT &amp; LEGAL</h2>
+<div class="bg-slate-200/50 dark:bg-slate-800/20 rounded-lg overflow-hidden">
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">help_center</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Help Center</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<div class="h-px bg-slate-200 dark:bg-slate-800/50 w-full ml-18"></div>
+<a class="flex items-center gap-4 px-4 min-h-14 justify-between hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-300 dark:bg-slate-700/50 shrink-0 size-10">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Terms of Service</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+</div>
+</section>
+<!-- Actions Section -->
+<section class="mt-8">
+<div class="bg-slate-200/50 dark:bg-slate-800/20 rounded-lg overflow-hidden">
+<button class="flex items-center w-full gap-4 px-4 min-h-14 justify-center text-primary hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150">
+<p class="text-base font-medium leading-normal">Log Out</p>
+</button>
+<div class="h-px bg-slate-200 dark:bg-slate-800/50 w-full"></div>
+<button class="flex items-center w-full gap-4 px-4 min-h-14 justify-center text-red-500 hover:bg-slate-200 dark:hover:bg-slate-800/50 transition-colors duration-150">
+<p class="text-base font-normal leading-normal">Delete Account</p>
+</button>
+</div>
+</section>
+<!-- Version Footer -->
+<footer class="py-8 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal">Version 1.0.2</p>
+</footer>
+</main>
+</div>
+</body></html>

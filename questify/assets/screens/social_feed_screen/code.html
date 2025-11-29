@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>QuestFeed - Social Feed</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0dccf2",
+            "secondary": "#A855F7",
+            "accent": "#F43F5E",
+            "background-light": "#f5f8f8",
+            "background-dark": "#101f22",
+            "surface-dark": "#1a2c30"
+          },
+          fontFamily: {
+            "display": ["Spline Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          boxShadow: {
+            'glow-primary': '0 0 15px rgba(13, 204, 242, 0.4), 0 0 5px rgba(13, 204, 242, 0.3)',
+            'glow-secondary': '0 0 15px rgba(168, 85, 247, 0.4), 0 0 5px rgba(168, 85, 247, 0.3)',
+            'glow-accent': '0 0 15px rgba(244, 63, 94, 0.4), 0 0 5px rgba(244, 63, 94, 0.3)',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+      background-color: #101f22;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-slate-100">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col overflow-x-hidden">
+<header class="sticky top-0 z-20 flex h-16 shrink-0 items-center justify-between bg-background-dark/80 px-4 py-2 backdrop-blur-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl text-primary">hub</span>
+<h1 class="text-xl font-bold text-white">Social Feed</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-surface-dark/80 text-slate-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-surface-dark/80 text-slate-300">
+<span class="material-symbols-outlined">forum</span>
+</button>
+</div>
+</header>
+<main class="flex-1 space-y-4 p-2 pb-24 sm:p-4">
+<div class="flex flex-col overflow-hidden rounded-xl border border-primary/20 bg-surface-dark shadow-lg shadow-black/20">
+<div class="flex items-center gap-3 p-4">
+<img class="h-11 w-11 rounded-full object-cover ring-2 ring-primary" data-alt="User avatar for Alex" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb6dcJPJYYY9Dsn9QlRD2d8cd3qSgfjA6KIeBz0t1L3GSWglPWWd9u9VoTl4oP1dIxOjDsQblyxetAwfNe_qojtmm8VJZCLbmVz6t9789sfcvrQGCcq7XZZNrmvNdHe4WfpEpzLlGaBhqPlhvMOiMBtXY207DD9x3IHPaUhiLX4BlqSAtNXA-t7j6l-XFGM338pDd7m0ZrnMTvgPDk-ETH18Rt5vHMpdJkcRRN8hmqe5aF9u2WrmtVw1VpstTpj3G4jo7WQkfEbg"/>
+<div class="flex-1">
+<p class="font-bold text-white">Alex</p>
+<p class="text-sm text-slate-400">2 hours ago</p>
+</div>
+<div class="flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">flag</span>
+</div>
+</div>
+<div class="px-4 pb-3">
+<p class="text-slate-300">The city is my playground! Scanned 10 landmarks and found the hidden mural. #UrbanExplorer #QuestComplete</p>
+</div>
+<div class="relative @container">
+<div class="aspect-[4/3] w-full bg-cover bg-center" data-alt="A colorful graffiti mural on a city wall at dusk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1WwLjlf9GivSSQ-5-3QFE9qN_EHW9pj2s1vPDr8ascMzr668-b3_7F2txe-zsvs_HPEUTEVRwfYY1eg9pr0F3wJuSnJ-1matBieOGnJH5npfBXWDZxzHRuoheG2qK5YJ3FnJVSqw3agWKTwKyl_6jaPl8RdWGRFfTArB5ce0oSwtJUAoTrkPgO0TKd5WBjpmK7RyPGHTQs5P40ehIVvgmh7XJB5zvR-5x3r-nwbXisIQpvjtwSzI4HQgax6_GZIaf5tpsuCe9UA");'></div>
+<div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent p-4">
+<p class="text-sm font-normal uppercase tracking-wider text-primary">Quest Completion</p>
+<p class="text-xl font-bold leading-tight tracking-tight text-white">Urban Explorer</p>
+</div>
+</div>
+<div class="flex items-center justify-between px-2 py-1">
+<div class="flex">
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-accent/10 hover:text-accent">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-sm font-bold">1.2k</p>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-primary/10 hover:text-primary">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-sm font-bold">88</p>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-secondary/10 hover:text-secondary">
+<span class="material-symbols-outlined">share</span>
+<p class="text-sm font-bold">15</p>
+</button>
+</div>
+<button class="mr-2 flex h-9 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary px-4 text-sm font-bold leading-normal text-slate-900 shadow-glow-primary transition-transform hover:scale-105">
+<span class="truncate">View Quest</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-xl border border-secondary/20 bg-surface-dark shadow-lg shadow-black/20">
+<div class="flex items-center gap-3 p-4">
+<img class="h-11 w-11 rounded-full object-cover ring-2 ring-secondary" data-alt="User avatar for Jasmine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfpDPjK41_IXyIt-xjFa7A_rtxOv7D9XMsKDXWTDQxQsdQEOTYGiGuSKAjBOL_Dkkoww8kGtVbNsI4wR3oqLXwzMVx3ezK5SVnU1bktqMj1gBzPVXUvml6sINYU2cZuX2gDr_Pw4_r0IXLGHSs51kMOk14sWKZ27HdmdPGqjjIYIDnWm-w8pOv2-tgiEpXbM9uli3MeRfospGzwkim3ZA2qCLHnZYtvRiUKP54LP2tt9u9DOjlMVQ374CtgY2mMC3ZWjAN5UGn8w"/>
+<div class="flex-1">
+<p class="font-bold text-white">Jasmine</p>
+<p class="text-sm text-slate-400">5 hours ago</p>
+</div>
+<div class="flex h-9 w-9 items-center justify-center rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined text-xl">workspace_premium</span>
+</div>
+</div>
+<div class="px-4 pb-3">
+<p class="text-slate-300">100 scans, let's go! So excited to have earned this shiny new badge. What should I scan next?</p>
+</div>
+<div class="px-4 pb-4">
+<div class="relative flex w-full flex-col items-center justify-center gap-3 overflow-hidden rounded-xl bg-gradient-to-br from-surface-dark to-purple-900/40 p-6">
+<div class="absolute -bottom-10 -right-10 h-32 w-32 rounded-full bg-secondary/20 blur-2xl"></div>
+<div class="absolute -top-10 -left-10 h-32 w-32 rounded-full bg-primary/20 blur-2xl"></div>
+<div class="flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-secondary to-purple-400 text-white shadow-glow-secondary">
+<span class="material-symbols-outlined !text-5xl">photo_camera</span>
+</div>
+<div class="text-center">
+<p class="text-sm font-normal uppercase tracking-wider text-secondary">New Badge Unlocked!</p>
+<p class="text-2xl font-bold leading-tight tracking-tight text-white">Scanner Pro</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-start px-2 py-1">
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-accent/10 hover:text-accent">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-sm font-bold">543</p>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-primary/10 hover:text-primary">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-sm font-bold">21</p>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-secondary/10 hover:text-secondary">
+<span class="material-symbols-outlined">share</span>
+<p class="text-sm font-bold">4</p>
+</button>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-xl border border-accent/20 bg-surface-dark shadow-lg shadow-black/20">
+<div class="flex items-center gap-3 p-4">
+<img class="h-11 w-11 rounded-full object-cover ring-2 ring-accent" data-alt="User avatar for Kenji" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO0MLF4Km3I9GP7e2b762jeuAXycADbuDW1SHBMPSCDWrrGubwMfT-uXaow4jkxOb0Lq731WCHp_1hmeaw-7tZgqqCaR_fkxjPV1KSHGgpdaKtxaMuphfrZxmtobpH_AKC_W8hDpd-J-Qp0A3gL_2Kw6YWpQ0wJJ73_u7CvZBgMi5FWAzL8kYSSKoNikZrQJLB9DhTirY37fdl9c0hL7uo5t6MUmMfO7-E7KmRmw4KgrzWmyFopQTKucWXPn7Iu4Jp2rSt5JUc4A"/>
+<div class="flex-1">
+<p class="font-bold text-white">Kenji</p>
+<p class="text-sm text-slate-400">1 day ago</p>
+</div>
+<div class="flex h-9 w-9 items-center justify-center rounded-full bg-accent/10 text-accent">
+<span class="material-symbols-outlined text-xl">trending_up</span>
+</div>
+</div>
+<div class="px-4 pb-4">
+<div class="relative flex w-full flex-row items-center justify-between gap-4 overflow-hidden rounded-xl bg-gradient-to-br from-surface-dark to-rose-900/40 p-4">
+<div class="absolute inset-y-0 -left-16 w-32 rotate-12 bg-accent/10 blur-xl"></div>
+<div class="flex flex-1 flex-col">
+<p class="text-sm uppercase tracking-wider text-accent">Weekly Leaderboard</p>
+<p class="text-xl font-bold text-white">Reached a new rank!</p>
+</div>
+<div class="flex h-16 w-16 items-center justify-center rounded-full border-4 border-accent bg-accent/10 text-center shadow-glow-accent">
+<p class="text-3xl font-black text-accent">#5</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-start px-2 py-1">
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-accent/10 hover:text-accent">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-sm font-bold">208</p>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-primary/10 hover:text-primary">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-sm font-bold">12</p>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-full p-3 text-slate-400 hover:bg-secondary/10 hover:text-secondary">
+<span class="material-symbols-outlined">share</span>
+<p class="text-sm font-bold">2</p>
+</button>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 z-20 mx-auto w-full max-w-md border-t border-slate-200/10 bg-background-dark/80 backdrop-blur-md">
+<div class="flex h-16 items-center justify-around px-2">
+<a class="flex flex-col items-center gap-1.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">checklist</span>
+<span class="text-xs font-bold">Quests</span>
+</a>
+<a class="group relative -translate-y-4" href="#">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary text-background-dark shadow-glow-primary transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl">qr_code_scanner</span>
+</div>
+</a>
+<a class="flex flex-col items-center gap-1.5 text-primary" href="#">
+<span class="material-symbols-outlined fill">hub</span>
+<span class="text-xs font-bold">Social</span>
+</a>
+<a class="flex flex-col items-center gap-1.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-bold">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

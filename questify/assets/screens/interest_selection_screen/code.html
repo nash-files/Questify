@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Interest Selection Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0dccf2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .interest-card {
+            background: linear-gradient(#1e2c2f, #142124);
+            border: 1px solid #3b5054;
+        }
+        .interest-card-selected {
+            border-color: #0dccf2;
+            box-shadow: 0 0 10px 0 #0dccf2;
+            color: #0dccf2;
+        }
+        .interest-card-selected .material-symbols-outlined {
+            color: #0dccf2;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col group/design-root overflow-hidden">
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col pt-6 overflow-y-auto">
+<!-- Header Text -->
+<header class="px-4 pb-3 text-center">
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight pt-6 pb-3 font-display">Choose Your Quests</h1>
+<p class="text-[#9cb5ba] text-base font-normal leading-normal pb-3 pt-1 font-display">Select categories to personalize your challenges.</p>
+</header>
+<!-- Interest Selection Grid -->
+<main class="flex-1 px-4">
+<div class="grid grid-cols-2 gap-3 p-0">
+<div class="interest-card-selected flex flex-1 gap-3 rounded-lg p-4 flex-col items-center justify-center aspect-square transition-all duration-300">
+<span class="material-symbols-outlined !text-[40px]">lightbulb</span>
+<div class="flex flex-col gap-1 text-center">
+<h2 class="text-white text-base font-bold leading-tight">Learning</h2>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal">Knowledge</p>
+</div>
+</div>
+<div class="interest-card flex flex-1 gap-3 rounded-lg p-4 flex-col items-center justify-center aspect-square transition-all duration-300">
+<span class="material-symbols-outlined !text-[40px] text-white">palette</span>
+<div class="flex flex-col gap-1 text-center">
+<h2 class="text-white text-base font-bold leading-tight">Creative</h2>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal">Creation</p>
+</div>
+</div>
+<div class="interest-card flex flex-1 gap-3 rounded-lg p-4 flex-col items-center justify-center aspect-square transition-all duration-300">
+<span class="material-symbols-outlined !text-[40px] text-white">groups</span>
+<div class="flex flex-col gap-1 text-center">
+<h2 class="text-white text-base font-bold leading-tight">Social</h2>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal">Interaction</p>
+</div>
+</div>
+<div class="interest-card-selected flex flex-1 gap-3 rounded-lg p-4 flex-col items-center justify-center aspect-square transition-all duration-300">
+<span class="material-symbols-outlined !text-[40px]">explore</span>
+<div class="flex flex-col gap-1 text-center">
+<h2 class="text-white text-base font-bold leading-tight">Exploration</h2>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal">Discovery</p>
+</div>
+</div>
+<div class="interest-card flex flex-1 gap-3 rounded-lg p-4 flex-col items-center justify-center aspect-square transition-all duration-300">
+<span class="material-symbols-outlined !text-[40px] text-white">stadia_controller</span>
+<div class="flex flex-col gap-1 text-center">
+<h2 class="text-white text-base font-bold leading-tight">Entertainment</h2>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal">Fun</p>
+</div>
+</div>
+<div class="interest-card flex flex-1 gap-3 rounded-lg p-4 flex-col items-center justify-center aspect-square transition-all duration-300">
+<span class="material-symbols-outlined !text-[40px] text-white">tag</span>
+<div class="flex flex-col gap-1 text-center">
+<h2 class="text-white text-base font-bold leading-tight">Social Media</h2>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal">Online</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Bottom Navigation Area -->
+<footer class="w-full p-4 pb-8 bg-background-dark/80 backdrop-blur-sm">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 flex-1 w-full bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em] font-display">
+<span class="truncate">Continue</span>
+</button>
+<p class="text-[#9cb5ba] text-sm font-normal leading-normal pt-4 px-4 text-center underline">Skip for now</p>
+</footer>
+</div>
+</body></html>

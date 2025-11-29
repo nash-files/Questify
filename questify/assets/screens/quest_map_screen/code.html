@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quest Map Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0dccf2",
+              "background-light": "#f5f8f8",
+              "background-dark": "#101f22",
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-screen max-h-[100dvh] w-full flex-col dark group/design-root overflow-hidden">
+<div class="flex-1 flex flex-col relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A stylized, fantastical world map with glowing neon paths connecting different regions." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBvIMWI1ShcjRTPRNBM8ydviyhLVmiTV7f-Twv3EJtixA_4vy9TbN-2UZ1ZazsXUzgGeMI00K8s7GON3EhOfBZWiIA1uc4UGtlbRXGiRMlU66fsI_sSyWp0AYC2kqVSG5riB5lv8NQNtP0hl3Qb_mtlOzi8YALW8ltkOcEO_wqvce771j436kz4H_8bLx0LW8Qw9_iNNDGXslM3Z8IsjMjslw39p4jRu6PyMlqSjWNNPvL83ajoLaLp1r7ZS-L4bj0PuaoUx0ABVA');">
+<div class="absolute inset-0 bg-gradient-to-t from-[#101f22] via-[#101f22]/50 to-transparent"></div>
+</div>
+<div class="relative z-10 p-4 pt-6 flex flex-col gap-4 bg-gradient-to-b from-[#101f22] via-[#101f22]/80 to-transparent">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="User avatar with a gradient border" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAv4rxgmuGGBKyNSSoKfNJ_66qpJypsilIqtJP2MgBchpoeZugvEMgaslnjyr3RNY_fejazhusNSjEOQBTctiM9uqmLr-FB_tqKenfDbiIoAX_Ife9lIVw1yL7EgAkVmhSMdsAk3zrU01ENeBr8GKwilkuzjs1sKJ8-FHV5qH-kF1gISKA573eN0bknUOCIx5d8UOsL9K09W5MkcQz5om5lkp_WdjqT3dQZjEjnc4B5ZHdJrsBwsuYX4tldz9imek1T7W0kdiR11w');"></div>
+<div>
+<p class="text-white text-lg font-bold leading-tight">Alex_Z</p>
+<p class="text-white/70 text-sm">Level 12</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-white/10 text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-2xl">search</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-white/10 text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-2xl">settings</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-white text-base font-medium leading-normal">Progress</p>
+<p class="text-primary text-sm font-semibold leading-normal">1250 / 2000 XP</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-primary" style="width: 62.5%;"></div>
+</div>
+</div>
+</div>
+<div class="relative z-10 flex flex-col items-end gap-2 p-4 mt-auto ml-auto">
+<button class="flex size-12 items-center justify-center rounded-xl bg-background-dark/80 shadow-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-2xl">add</span>
+</button>
+<button class="flex size-12 items-center justify-center rounded-xl bg-background-dark/80 shadow-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-2xl">remove</span>
+</button>
+<button class="flex size-12 items-center justify-center rounded-xl bg-background-dark/80 shadow-lg backdrop-blur-sm mt-2">
+<span class="material-symbols-outlined text-white text-2xl">my_location</span>
+</button>
+</div>
+<div class="h-24 flex-shrink-0"></div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 z-30 bg-background-dark/80 backdrop-blur-lg border-t border-white/10">
+<div class="flex justify-around items-start pt-2 pb-4">
+<a class="flex flex-col items-center gap-1 text-white/60 w-1/5" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary w-1/5" href="#">
+<span class="material-symbols-outlined text-2xl">explore</span>
+<span class="text-xs font-bold">Quests</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white w-1/5 -mt-4" href="#">
+<div class="relative flex items-center justify-center">
+<div class="absolute inset-0 bg-primary rounded-full blur-md"></div>
+<div class="relative bg-primary text-black rounded-full p-4 size-16 flex items-center justify-center shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-4xl">qr_code_scanner</span>
+</div>
+</div>
+<span class="text-xs mt-2 font-medium">Scan</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white/60 w-1/5" href="#">
+<span class="material-symbols-outlined text-2xl">group</span>
+<span class="text-xs">Social</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white/60 w-1/5" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-xs">Profile</span>
+</a>
+</div>
+</div>
+</div>
+
+</body></html>
